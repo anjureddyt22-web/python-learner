@@ -1,0 +1,10 @@
+s=input("enter sentence")
+
+words=s.split()
+print("words :", len(words))
+count=0
+for ch in s:
+    if ch.lower() in "aeiou":
+        count=count+1
+print(count)
+print("reverse :",s[::-1])
