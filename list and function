@@ -1,0 +1,9 @@
+l=[]
+for i in range(5):
+    i=int(input("enter number :"))
+    l.append(i)
+print(l)
+def smallest(l):
+    print(min(l))
+
+smallest(l)
