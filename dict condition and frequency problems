@@ -1,0 +1,26 @@
+
+r={v:v*v for v in range(1,11) if v%2==0}
+print(r)
+s={v:v*v for v in range(1,6) }
+print(s)
+r={v:v*v*v for v in range(1,11) if v%2!=0}
+print(r)
+marks={
+    "math":85,"pythin":90,"java":65,"ai":95
+}
+o={k:v for k,v in marks.items() if v>80}
+print(o)
+
+names=["anjali","sravs","mythri"]
+c={name:len(name) for name in names }
+print(c)
+q={k:"even" if k%2==0 else "odd" for k in range(1,11)}
+print(q)
+count={}
+n=[1,2,2,3,3,3,4,4]
+for x in n:
+    if x in count:
+        count[x]+=1
+    else:
+        count[x]=1
+print(count)
