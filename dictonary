@@ -1,0 +1,30 @@
+student={
+    "name":"anjali",
+    "age":20,
+    "course":"cai"
+}
+print(student)
+print(student["name"])
+student["age"]=21
+print(student)
+student.pop("age")
+print(student)
+print(student.get("name"))
+print(student.get("age",0))
+print(student.keys())
+print(student.values())
+print(student.items())
+for key,value in student.items():
+    print(key,value)
+student.update({"name":"deekshi","age":22,'x':10})
+print(student)
+student.setdefault('z',20)
+print(student)
+for key in student:
+    print(key)
+del student["age"]
+print(student)
+b={'v':30}
+student.update(b)
+print(student)
+print(student.setdefault('age', 23))
