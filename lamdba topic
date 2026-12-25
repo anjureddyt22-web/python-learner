@@ -1,0 +1,20 @@
+t=lambda a,b,c:a if (a>=b and a>c) else (b if b>c else c)
+print(t(1,49,6))
+p=lambda a:"positive " if(a>0) else ("magative" if a<0 else "zero")
+print(p(1))
+s=lambda p:p.startswith('a')
+print(s("anju"))
+l=[1,2,3,4,5]
+sq=list(map(lambda x:x*10,l))
+print(sq)
+li=[1,2,3,4,5,6,7,8,9]
+re=list(filter(lambda b:b>3,li))
+print(re)
+f=["assddf","assd","ZASCFD","sdsd","xccvv"]
+r=sorted(f,key=lambda q:len(q))
+print(r)
+n=[3,4,2,6,8,2,1]
+w=sorted(n,key=lambda x:-x)
+print(w)
+g=lambda a: sum(map(int,str(abs(a))))
+print(g(123))
