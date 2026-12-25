@@ -1,0 +1,8 @@
+a=19
+b=9
+try:
+    print(a/b)
+except:
+    print("cannot divisible by zero")
+else:
+    print("no error accqured")
