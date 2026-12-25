@@ -1,0 +1,33 @@
+q=[i for i in range(1,11)]
+print(q)
+e=[i for i in range(1,51) if i%2==0]
+print(e)
+s=[i*i for i in range(1,11)]
+print(s)
+f=[i for i in range(1,51) if i%5==0]
+print(f)
+num=[1,2,3,45,65,6423,45,89]
+n=[i for i in num if i>10]
+print(n)
+w=["qsddf",'asdfgg','dft','rfthy']
+u=[ i[0] for i in w if len(i)==3]
+print(u)
+k=[1,-2,3,4,5,-6,7,8,9]
+g=["even" if i%2==0 else "odd" for i in k]
+print(g)
+x=[abs(i) for i in k]
+print(x)
+a=[0 if x>50 else x for x in num]
+print(a)
+na="anjali"
+n=[i  for i in na if i not in "aeiou"]
+print(n)
+num=[[1,2,3] ,[4,5,6],[7,8,9]]
+num=[i for sublist in num for i in sublist]
+print(num)
+a=[1,2,3]
+b=[2,3]
+list=[x for x in a and b ]
+print(list)
+m=[n*i for i in range(1,11) for n in range(1,6)]
+print(m) 
