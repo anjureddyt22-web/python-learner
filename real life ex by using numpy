@@ -1,0 +1,13 @@
+import numpy as np
+list=[]
+n=int(input("enter the number of items price you want to enter : "))
+for i in range(1,n+1):
+    item=int(input("enter the price if each item : "))
+    list.append(item)
+pp=np.array([list])
+total=np.sum(pp)
+print("total amount:",total)
+avg=np.mean(pp)
+print("average amount: ",avg)
+print("the items which are more then 500 : " ,pp[pp>500])
+print(np.sort(pp))
